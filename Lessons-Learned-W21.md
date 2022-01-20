@@ -6,6 +6,7 @@
 * Gemeinsame Durchführung für FHB/TDU (VL/Sprechstunde)
 
 
+
 # Besser nicht noch mal / Ändern, wenn möglich
 
 * Skripte könnten etwas ausführlicher sein
@@ -18,7 +19,7 @@
     - Präsentation in GH: Jupyter aus Markdown erzeugen? Export/Bereitstellung auf Colab?
     - Package/Release/Branch: PDF ala mdBook mit Pandoc erzeugen? (Offline, Rumkritzeln)
 * Motivation zur Bearbeitung der letzten Blätter war nicht vorhanden (Punkte vergeben? Bonus für Klausur?)
-* Zeit zwischen Sprechstunde und Übung/Praktikum etwas zu knapp
+* Zeit zwischen Freigabe des Materials und der Sprechstunde und der Übung/Praktikum etwas zu knapp
 * Eintragen der Abgaben im ILIAS war etwas umständlich
 
 
@@ -28,8 +29,10 @@
 * Kahoots sind positiv angekommen
 * Webseiten (Skript) kam gut an
 * Videos auf YT kamen gut an
-* Arbeitsmodus: Material - Sprechstunde + Kahoots - Abgabe/Übung
+* Arbeitsmodus: Material > Selbststudium > Sprechstunde + Kahoots > Bearbeitung > Abgabe/Übung
 * Single Point of Information: Alles in einer Quelle
+* OER wurde positiv wahrgenommen
+* Konstruktiver Umgang mit Feedback (und Einfordern von Feedback) positiv
 
 
 
@@ -52,7 +55,7 @@
 * Notizen/Audio/Video in den Sprechstunden auch online stellen?
     * Deutlicher Hinweis im Syllabus: Notizen sind nicht unbedingt vollständig, Studis sollen sich eigene Notizen/Anmerkungen machen
 * Change-Log für die Studis sichtbar machen (was wurde wann am Skript/Webseite/Notizen geändert)
-
+* Webseite als GH-Page (Datenschutzerklärung...)
 
 
 
