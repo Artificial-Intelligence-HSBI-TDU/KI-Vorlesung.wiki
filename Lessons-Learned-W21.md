@@ -16,6 +16,7 @@
     * Webseite
         * Hugo, aber anderes Template? (https://github.com/thegeeklab/hugo-geekdoc)
         * mdBook statt Hugo (https://github.com/rust-lang/mdBook)
+        * nur Pandoc? (https://wstyler.ucsd.edu/posts/pandoc_website.html)
     * Präsentation in GH: Jupyter aus Markdown erzeugen? Export/Bereitstellung auf Colab?
     * Package/Release/Branch: PDF ala mdBook mit Pandoc erzeugen? (Offline, Rumkritzeln)
 * Motivation zur Bearbeitung der letzten Blätter war nicht vorhanden (Punkte vergeben? Bonus für Klausur?)
