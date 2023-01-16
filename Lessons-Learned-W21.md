@@ -15,7 +15,7 @@
 * Framework zu kompliziert und fragil (Pandoc -> TeX, Pandoc -> Hugo -> Web)
     * Webseite
         * Hugo, aber anderes Template? (https://github.com/thegeeklab/hugo-geekdoc)
-        * mdBook statt Hugo (https://github.com/rust-lang/mdBook)
+        * mdBook statt Hugo (https://github.com/rust-lang/mdBook plus https://github.com/squidfunk/mkdocs-material)
         * nur Pandoc? (https://wstyler.ucsd.edu/posts/pandoc_website.html)
         * GitBook? (https://www.gitbook.com/explore)
         * MkDocs? (https://github.com/mkdocs/mkdocs)
