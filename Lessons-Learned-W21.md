@@ -15,10 +15,10 @@
 * Framework zu kompliziert und fragil (Pandoc -> TeX, Pandoc -> Hugo -> Web)
     * Webseite
         * Hugo, aber anderes Template? (https://github.com/thegeeklab/hugo-geekdoc)
-        * mdBook statt Hugo (https://github.com/rust-lang/mdBook plus https://github.com/squidfunk/mkdocs-material)
+        * mdBook statt Hugo (https://github.com/rust-lang/mdBook)
         * nur Pandoc? (https://wstyler.ucsd.edu/posts/pandoc_website.html)
         * GitBook? (https://www.gitbook.com/explore)
-        * MkDocs? (https://github.com/mkdocs/mkdocs)
+        * MkDocs? (https://github.com/mkdocs/mkdocs plus https://github.com/squidfunk/mkdocs-material)
     * Präsentation in GH: Jupyter aus Markdown erzeugen? Export/Bereitstellung auf Colab?
     * Package/Release/Branch: PDF ala mdBook mit Pandoc erzeugen? (Offline, Rumkritzeln)
 * Motivation zur Bearbeitung der letzten Blätter war nicht vorhanden (Punkte vergeben? Bonus für Klausur?)
