@@ -14,7 +14,7 @@
 * Kahoot-Quizzes sind im freien Account funktional beschränkt, erfordern immer noch ein Backup
 * Framework zu kompliziert und fragil (Pandoc -> TeX, Pandoc -> Hugo -> Web)
     * Webseite
-        * Hugo, aber anderes Template? (https://github.com/thegeeklab/hugo-geekdoc)
+        * Hugo, aber anderes Template? (https://github.com/thegeeklab/hugo-geekdoc, https://github.com/luizdepra/hugo-coder/)
         * mdBook statt Hugo (https://github.com/rust-lang/mdBook)
         * nur Pandoc? (https://wstyler.ucsd.edu/posts/pandoc_website.html)
         * GitBook? (https://www.gitbook.com/explore)
