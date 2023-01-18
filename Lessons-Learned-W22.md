@@ -41,12 +41,14 @@
 
 * Skript/Webseite:
   * Case Studies in die Webseite aufnehmen
+  * Dark-Mode funktionsfähig machen (Bilder abdunkeln oder als invertierte Variante, CSS für Kästchen anpassen)
+  * PDF-Version des Skripts
 * Peer-Feedback:
   * Peer-Feedback: Kriterien verbessern, Freitext (mit Richtlinien), vor Praktikum
   * Peer-Feedback: in großer Gruppe
   * Peer-Feedback: anonym
 * Vorlesung und Praktikum/Übung:
-  * Praktikum: (zuviel) Programmieranteil -> mehr theoretische Aufgaben(?)
+  * Praktikum: (zuviel) Programmieranteil -> mehr theoretische Aufgaben
   * Praktikum: "amtliche" (richtige) Lösung gemeinsam erarbeiten
   * Praktikum ala "AoC": 1 Stern für Hausaufgabe (mit Feedback), in Übung besprechen, in Übung darauf aufbauende Aufgabe (2. Stern)
   * Poster: Kriterien deutlicher, Beispiel als Vorlage
