@@ -23,5 +23,5 @@ Eventuell in je eine Sitzung zusammenfassen:
 - lin.+log. Regression (1 Sitzung)
 - Train/Test + Performanzanalyse (1 Sitzung)
 
-TDU: Start mit Perzeptron/MLP?
+TDU: Start mit Perzeptron/MLP?  
 HSBI: Intro als Überblick/Gesamtbild und dann "Reinzoomen" in den Baukasten
