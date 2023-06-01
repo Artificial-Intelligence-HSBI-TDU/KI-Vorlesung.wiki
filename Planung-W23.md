@@ -10,7 +10,7 @@ Vorlesung Co-Teaching
 - ~~evtl. eine Aufgabe, die über das gesamte Semester läuft => Poster mit Bewertung durch die Studis (Peer-Feedback)~~
 
 
-TDU: 30% Übung, 20% Zwischenprüfung, 50% Endprüfung
+TDU: 30% Übung, 20% Zwischenprüfung, 50% Endprüfung  
 HSBI: Testat für Praktikum, Klausur am Ende
 
 
