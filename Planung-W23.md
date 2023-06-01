@@ -1,5 +1,5 @@
-Vorlesungszeiten HSBI: 09.10.2023 - 26.01.2024 (15 Wochen, 1 Woche Weihnachtspause 25.-31.12.)
-Vorlesungszeiten TDU: 18.09.2023 - 22.12.2023 (13 Wochen, 1 Woche Zwischenprüfung: 04.-12.11./KW45)
+Vorlesungszeiten HSBI: 09.10.2023 - 26.01.2024 (15 Wochen, 1 Woche Weihnachtspause 25.-31.12.)  
+Vorlesungszeiten TDU: 18.09.2023 - 22.12.2023 (13 Wochen, 1 Woche Zwischenprüfung: 04.-12.11./KW45)  
 => 4 Wochen Verschiebung, ab 5. Woche synchron (ab KW42)
 
 Vorlesung Co-Teaching
