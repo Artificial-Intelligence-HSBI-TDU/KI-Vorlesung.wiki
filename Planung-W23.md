@@ -18,6 +18,9 @@ Ideen für neue Themen:
 - NLP: Transformer, Chatbots, LLM
 - Logik: Resolution
 
-Eventuell in je eine Sitzung zusammenfassen: Intro+Suche (1 Sitzung), lin.+log. Regression (1 Sitzung), Train/Test + Performanzanalyse (1 Sitzung)
+Eventuell in je eine Sitzung zusammenfassen: 
+- Intro+Suche (1 Sitzung)
+- lin.+log. Regression (1 Sitzung)
+- Train/Test + Performanzanalyse (1 Sitzung)
 
 TDU: Start mit Perzeptron/MLP?
