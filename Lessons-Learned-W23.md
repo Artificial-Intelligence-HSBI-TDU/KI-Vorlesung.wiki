@@ -2,7 +2,7 @@
 
 * Vorlesung: Flipped-Classroom (Videos+Skript, Sprechstunden mit Fallstudien)
 * Praktikum: 
-  * 10 Aufgabenblätter mit Diskussion und Testat (FHB) / Note (TDU)
+  * 10 Aufgabenblätter mit Diskussion und Testat (FHB) / Bonuspunkte (TDU)
 * Note: 1x schriftliche Prüfung
 * Gemeinsame Durchführung für FHB/TDU (VL/Sprechstunde)
 * Discussion im Repo für Ankündigungen etc.
@@ -13,10 +13,16 @@
 * Videos über YouTube
 * Skript (Webseite) wurde positiv angenommen
 * Testat im Praktikum hat gut funktioniert - viele interessante und stressfreie Diskussionen (HSBI)
+* Aufgabe mit Datensatz und Analyse kam gut an (trotz Kritik vom letzten Jahr bzgl. "zu viel Programmieren")
+* Aufgabe zum Perzeption/MLP (Webseite "Tensorflow Playground") kam gut an
+
 
 
 # What could've gone better
 
+* Vorlesung/Sprechstunde wurde nur von ca. 10..12 Personen besucht
+* Bereitschaft an aktiver Teilnahme hat abgenommen, sowohl bei Vorbereitung auf Sitzung als auch bei Fallbeispielen in Sitzung
+* Bonuspunkte (10%) haben nicht richtig motiviert (TDU) (W22: bei 20% Bonus war die Beteiligung an der Übung deutlich höher)
 
 
 
@@ -28,7 +34,8 @@
   * Dark-Mode funktionsfähig machen (Bilder abdunkeln oder als invertierte Variante, CSS für Kästchen anpassen)
   * PDF-Version des Skripts
 * Vorlesung und Praktikum/Übung:
-  * Praktikum: (zuviel) Programmieranteil -> mehr theoretische Aufgaben
+  * Praktikum: Peer-Feedback-Kriterien (extra Fragen auf Übungsblatt?) vorgeben für Diskussion unter den Studis (wie "abholen"?)
+  * Praktikum: Handsimulationen noch relevant? -> mehr "echte" theoretische Aufgaben, und mehr Arbeiten mit kleinen realen Problemen (?)
   * Praktikum: "amtliche" (richtige) Lösung gemeinsam erarbeiten
   * Praktikum ala "AoC": 1 Stern für Hausaufgabe (mit Feedback), in Übung besprechen, in Übung darauf aufbauende Aufgabe (2. Stern)
 
