@@ -14,7 +14,7 @@
 * Skript (Webseite) wurde positiv angenommen
 * Testat im Praktikum hat gut funktioniert - viele interessante und stressfreie Diskussionen (HSBI)
 * Aufgabe mit Datensatz und Analyse kam gut an (trotz Kritik vom letzten Jahr bzgl. "zu viel Programmieren")
-* Aufgabe zum Perzeption/MLP (Webseite "Tensorflow Playground") kam gut an (9.1 und 9.3; 9.2 kann eigentlich weg)
+* Aufgabe zum Perzeption/MLP (Webseite "Tensorflow Playground") kam gut an (9.1 und 9.3 liefen super; 9.2 kann eigentlich weg)
 * 10.2 hat viele Diskussionen angeregt, 10.3 war generierter Code (kein Verständnis); 10.1 wurde nicht gemacht
 
 
