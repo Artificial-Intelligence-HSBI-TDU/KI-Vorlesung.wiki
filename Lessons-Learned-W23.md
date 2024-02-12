@@ -24,6 +24,7 @@
 * Vorlesung/Sprechstunde wurde nur von ca. 10..12 Personen besucht
 * Bereitschaft an aktiver Teilnahme hat abgenommen, sowohl bei Vorbereitung auf Sitzung als auch bei Fallbeispielen in Sitzung
 * Bonuspunkte (10%) haben nicht richtig motiviert (TDU) (W22: bei 20% Bonus war die Beteiligung an der Übung deutlich höher)
+* Praktikum: Handsimulationen teilweise zu lang (Entscheidungsbäume), Werte aus Formeln zu "frickelig" (Aktivierungsfunktion in 10.2)
 
 
 
