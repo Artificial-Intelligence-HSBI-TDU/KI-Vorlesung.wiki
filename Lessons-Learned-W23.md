@@ -33,7 +33,7 @@
   * Case Studies erweitern
   * Themen ergänzen: LLM, Logik/Prolog, Einführung mit Blick auf adaptive und nicht-adaptive Modelle
   * Dark-Mode funktionsfähig machen (Bilder abdunkeln oder als invertierte Variante, CSS für Kästchen anpassen)
-  * PDF-Version des Skripts
+  * PDF-Version des Skripts (auch Einbinden der Attachments/handschriftliche Notizen)
 * Vorlesung und Praktikum/Übung:
   * Praktikum: Peer-Feedback-Kriterien (extra Fragen auf Übungsblatt?) vorgeben für Diskussion unter den Studis (wie "abholen"?)
   * Praktikum: Handsimulationen noch relevant? -> mehr "echte" theoretische Aufgaben, und mehr Arbeiten mit kleinen realen Problemen (?)
