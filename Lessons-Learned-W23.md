@@ -38,6 +38,7 @@
   * Praktikum: Peer-Feedback-Kriterien (extra Fragen auf Übungsblatt?) vorgeben für Diskussion unter den Studis (wie "abholen"?)
   * Praktikum: Handsimulationen noch relevant? -> mehr "echte" theoretische Aufgaben, und mehr Arbeiten mit kleinen realen Problemen (?)
   * 10.2: einfache Aktivierungsfunktion (Quadrat o.ä. - leicht abzuleiten, Formeln für Update nicht im Skript: selbst ausrechnen als Ersatz für 10.1)
+  * Praktikum: Schreibweise $w_0$ vs. $b$ und Einbeziehung in Gewichtsupdates
   * Praktikum: "amtliche" (richtige) Lösung gemeinsam erarbeiten
   * Praktikum ala "AoC": 1 Stern für Hausaufgabe (mit Feedback), in Übung besprechen, in Übung darauf aufbauende Aufgabe (2. Stern)
 * Zeitlich umplanen: Einstieg Überblick/Modellierung, DTL, Perzeptron/MLP und dann Games, CSP, GA, Suche (Themen nach Weihnachten kommen immer kaum noch an - bei Suche wäre das ein einfacheres Thema; zusätzlich gute Vorbereitung für paralleles ML-Modul)
